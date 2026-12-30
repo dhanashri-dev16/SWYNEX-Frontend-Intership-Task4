@@ -1,0 +1,322 @@
+{
+ "Physics": [
+  {
+   "question": "What is the SI unit of magnetic flux?",
+   "options": [
+    "Tesla",
+    "Weber",
+    "Henry",
+    "Farad"
+   ],
+   "answer": 1,
+   "explanation": "Magnetic flux is measured in weber (Wb). Tesla is the unit of flux density.",
+   "topic": "Magnetic flux",
+   "chapter": "Electromagnetic Induction"
+  },
+  {
+   "question": "In simple harmonic motion, acceleration is directly proportional to:",
+   "options": [
+    "Velocity",
+    "Time",
+    "Displacement",
+    "Mass"
+   ],
+   "answer": 2,
+   "explanation": "a = -ω²x, so acceleration is proportional to displacement and opposite in direction.",
+   "topic": "Simple harmonic motion",
+   "chapter": "Oscillations"
+  },
+  {
+   "question": "The work done in an isochoric process is:",
+   "options": [
+    "Zero",
+    "Positive",
+    "Negative",
+    "Infinite"
+   ],
+   "answer": 0,
+   "explanation": "Volume stays constant, so no pressure-volume work is done.",
+   "topic": "Isochoric process",
+   "chapter": "Thermodynamics"
+  },
+  {
+   "question": "The dimensional formula of force is:",
+   "options": [
+    "[MLT⁻²]",
+    "[ML²T⁻²]",
+    "[MLT⁻¹]",
+    "[ML⁻¹T⁻²]"
+   ],
+   "answer": 0,
+   "explanation": "Force = mass × acceleration.",
+   "topic": "Force",
+   "chapter": "Units and Measurements"
+  },
+  {
+   "question": "In Young's double slit experiment, fringe width is:",
+   "options": [
+    "λD/d",
+    "λd/D",
+    "Dd/λ",
+    "d/λD"
+   ],
+   "answer": 0,
+   "explanation": "Fringe width = λD/d.",
+   "topic": "Young's interference experiment",
+   "chapter": "Wave Optics"
+  },
+  {
+   "question": "The resistance of an ideal voltmeter is:",
+   "options": [
+    "Zero",
+    "Infinite",
+    "1 Ω",
+    "100 Ω"
+   ],
+   "answer": 1,
+   "explanation": "An ideal voltmeter draws no current.",
+   "topic": "Voltmeter",
+   "chapter": "Current Electricity"
+  }
+ ],
+ "Chemistry": [
+  {
+   "question": "What is the pH of a neutral solution at 25°C?",
+   "options": [
+    "0",
+    "1",
+    "7",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "At 25°C, [H+] = 10⁻⁷ M in a neutral solution, so pH = 7.",
+   "topic": "PH",
+   "chapter": "Ionic Equilibria"
+  },
+  {
+   "question": "How many atoms are there per unit cell in an FCC lattice?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "8 corners × 1/8 + 6 faces × 1/2 = 4.",
+   "topic": "Cubic crystal system",
+   "chapter": "Solid State"
+  },
+  {
+   "question": "What is the unit of the rate constant of a first order reaction?",
+   "options": [
+    "s⁻¹",
+    "mol L⁻¹ s⁻¹",
+    "L mol⁻¹ s⁻¹",
+    "No unit"
+   ],
+   "answer": 0,
+   "explanation": "Rate = k[A], so k has the unit of 1/time.",
+   "topic": "Reaction rate constant",
+   "chapter": "Chemical Kinetics"
+  },
+  {
+   "question": "Which of these is a colligative property?",
+   "options": [
+    "Viscosity",
+    "Osmotic pressure",
+    "Surface tension",
+    "Refractive index"
+   ],
+   "answer": 1,
+   "explanation": "It depends on the number of solute particles.",
+   "topic": "Colligative properties",
+   "chapter": "Solutions"
+  },
+  {
+   "question": "The SI unit of molar conductivity is:",
+   "options": [
+    "S m² mol⁻¹",
+    "S m⁻¹",
+    "Ω m",
+    "mol L⁻¹"
+   ],
+   "answer": 0,
+   "explanation": "Molar conductivity is conductivity divided by concentration.",
+   "topic": "Molar conductivity",
+   "chapter": "Electrochemistry"
+  },
+  {
+   "question": "Which gas is evolved when sodium reacts with ethanol?",
+   "options": [
+    "Oxygen",
+    "Hydrogen",
+    "Carbon dioxide",
+    "Methane"
+   ],
+   "answer": 1,
+   "explanation": "Sodium ethoxide and hydrogen are formed.",
+   "topic": "Ethanol",
+   "chapter": "Alcohols, Phenols and Ethers"
+  }
+ ],
+ "Mathematics": [
+  {
+   "question": "What is the derivative of sin x?",
+   "options": [
+    "cos x",
+    "-cos x",
+    "-sin x",
+    "tan x"
+   ],
+   "answer": 0,
+   "explanation": "d/dx (sin x) = cos x.",
+   "topic": "Derivative",
+   "chapter": "Differentiation"
+  },
+  {
+   "question": "What is the integral of 1/x dx?",
+   "options": [
+    "x + C",
+    "log |x| + C",
+    "-1/x² + C",
+    "eˣ + C"
+   ],
+   "answer": 1,
+   "explanation": "The integral of 1/x is log |x| + C (natural log).",
+   "topic": "Natural logarithm",
+   "chapter": "Integration"
+  },
+  {
+   "question": "The determinant of the matrix [[2, 3], [1, 4]] is:",
+   "options": [
+    "5",
+    "11",
+    "8",
+    "-5"
+   ],
+   "answer": 0,
+   "explanation": "2×4 - 3×1 = 5.",
+   "topic": "Determinant",
+   "chapter": "Matrices and Determinants"
+  },
+  {
+   "question": "The slope of the line 2x + 3y = 6 is:",
+   "options": [
+    "2/3",
+    "-2/3",
+    "3/2",
+    "-3/2"
+   ],
+   "answer": 1,
+   "explanation": "y = -(2/3)x + 2.",
+   "topic": "Slope",
+   "chapter": "Straight Line"
+  },
+  {
+   "question": "The value of sin²θ + cos²θ is:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "sin 2θ"
+   ],
+   "answer": 1,
+   "explanation": "This is a basic trigonometric identity.",
+   "topic": "Pythagorean trigonometric identity",
+   "chapter": "Trigonometry"
+  },
+  {
+   "question": "If a fair coin is tossed twice, the probability of two heads is:",
+   "options": [
+    "1/2",
+    "1/3",
+    "1/4",
+    "3/4"
+   ],
+   "answer": 2,
+   "explanation": "1/2 × 1/2 = 1/4.",
+   "topic": "Probability",
+   "chapter": "Probability"
+  }
+ ],
+ "Biology": [
+  {
+   "question": "Where does double fertilisation occur?",
+   "options": [
+    "Gymnosperms",
+    "Angiosperms",
+    "Bryophytes",
+    "Pteridophytes"
+   ],
+   "answer": 1,
+   "explanation": "Double fertilisation is a feature of flowering plants (angiosperms).",
+   "topic": "Double fertilization",
+   "chapter": "Reproduction in Plants"
+  },
+  {
+   "question": "Which is the functional unit of the kidney?",
+   "options": [
+    "Neuron",
+    "Alveolus",
+    "Nephron",
+    "Villus"
+   ],
+   "answer": 2,
+   "explanation": "Nephrons filter blood and form urine.",
+   "topic": "Nephron",
+   "chapter": "Excretion"
+  },
+  {
+   "question": "Which enzyme joins DNA fragments?",
+   "options": [
+    "Helicase",
+    "Ligase",
+    "Amylase",
+    "Pepsin"
+   ],
+   "answer": 1,
+   "explanation": "DNA ligase joins DNA fragments, such as Okazaki fragments.",
+   "topic": "DNA ligase",
+   "chapter": "Biotechnology"
+  },
+  {
+   "question": "Which is the powerhouse of the cell?",
+   "options": [
+    "Ribosome",
+    "Mitochondrion",
+    "Golgi body",
+    "Lysosome"
+   ],
+   "answer": 1,
+   "explanation": "Mitochondria produce ATP.",
+   "topic": "Mitochondrion",
+   "chapter": "Cell Structure"
+  },
+  {
+   "question": "Which hormone lowers blood glucose?",
+   "options": [
+    "Glucagon",
+    "Insulin",
+    "Adrenaline",
+    "Thyroxine"
+   ],
+   "answer": 1,
+   "explanation": "Insulin helps cells take up glucose.",
+   "topic": "Insulin",
+   "chapter": "Control and Coordination"
+  },
+  {
+   "question": "Which base is present in RNA but not in DNA?",
+   "options": [
+    "Adenine",
+    "Guanine",
+    "Uracil",
+    "Cytosine"
+   ],
+   "answer": 2,
+   "explanation": "RNA has uracil in place of thymine.",
+   "topic": "Uracil",
+   "chapter": "Molecular Basis of Inheritance"
+  }
+ ]
+}
