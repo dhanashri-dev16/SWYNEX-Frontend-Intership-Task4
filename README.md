@@ -2,7 +2,7 @@
 
 A quiz website for Class 12 students preparing for MHT CET (PCM and PCB).
 
-**Live URL:** add your link here
+**Live URL:** https://dhanashri-dev16.github.io/SWYNEX-Frontend-Intership-Task4/
 
 ## Features
 - Responsive design
@@ -15,7 +15,6 @@ A quiz website for Class 12 students preparing for MHT CET (PCM and PCB).
 - Best score saved in the browser
 - Dark mode
 - Chapter-wise practice
-- Security headers (vercel.json)
 - Terms and Conditions page
 - Header, sections, study-tip articles and footer
 
